@@ -1,0 +1,31 @@
+<svg width="48" height="48" viewBox="0 0 47.29 47.29" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradOuter" x1="-45.45" y1="23.12" x2="-0.32" y2="23.12" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C05621" stop-opacity="0.53"/>
+      <stop offset="1" stop-color="#C05621" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="gradInner" x1="-9.69" y1="45.16" x2="11.99" y2="21.74" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D97742" stop-opacity="0.51"/>
+      <stop offset="1" stop-color="#D97742" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="-46.09" y="1.21" width="45.13" height="45.11" rx="6.09" ry="6.70"
+        transform="matrix(0.00524,-1,1,0.0049,0,0)"
+        fill="#D97742" fill-opacity="0.1" 
+        stroke="url(#gradOuter)" stroke-width="2"/>
+
+  <rect x="-14.06" y="18.46" width="29.91" height="29.91" rx="6.09" ry="6.70"
+        transform="matrix(0.72613,-0.68756,0.68798,0.72573,0,0)"
+        fill="#C05621" fill-opacity="0.1" 
+        stroke="url(#gradInner)" stroke-width="1.5"/>
+
+  <text x="24" y="24.5"
+        font-family="Arial, sans-serif" 
+        font-weight="bold" 
+        font-size="15"
+        text-anchor="middle" 
+        fill="#FFD1C4">RR</text>
+
+  <path d="M13.68 31.52h9.99v1.99H13.68z" fill="#FFD1C4"/>
+</svg>

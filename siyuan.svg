@@ -1,0 +1,38 @@
+<svg width="48" height="48" viewBox="0 0 47.29 47.29" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradOuter" x1="-45.45" y1="23.12" x2="-0.32" y2="23.12" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#880E4F" stop-opacity="0.53"/>
+      <stop offset="1" stop-color="#C2185B" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="gradInner" x1="-9.69" y1="45.16" x2="11.99" y2="21.74" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F48FB1" stop-opacity="0.51"/>
+      <stop offset="1" stop-color="#EC407A" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="siyuanFace" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF80AB"/>
+      <stop offset="100%" stop-color="#F50057"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="-46.09" y="1.21" width="45.13" height="45.11" rx="6.09" ry="6.70"
+        transform="matrix(0.00524,-1,1,0.0049,0,0)"
+        fill="#FCE4EC" fill-opacity="0.1" 
+        stroke="url(#gradOuter)" stroke-width="1.8"/>
+
+  <rect x="-14.06" y="18.46" width="29.91" height="29.91" rx="6.09" ry="6.70"
+        transform="matrix(0.72613,-0.68756,0.68798,0.72573,0,0)"
+        fill="#F8BBD0" fill-opacity="0.1" 
+        stroke="url(#gradInner)" stroke-width="1.4"/>
+
+  <g transform="translate(1.0, 0.5) scale(0.70)">
+    <g fill="#6A1B9A">
+      <path d="M 24 17.332031 L 20 30.667969 L 24 37.332031 L 32 45.332031 L 34.667969 33.332031 L 32 25.332031 Z"/>
+      <path d="M 40 17.332031 L 37.332031 30.667969 L 40 37.332031 L 49.332031 46.667969 L 49.332031 26.667969 Z"/>
+    </g>
+
+    <g fill="url(#siyuanFace)">
+      <path d="M 24 17.332031 L 14.667969 26.667969 L 14.667969 46.667969 L 24 37.332031 Z"/>
+      <path d="M 40 17.332031 L 32 25.332031 L 32 45.332031 L 40 37.332031 Z"/>
+    </g>
+  </g>
+</svg>
