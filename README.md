@@ -20,4 +20,18 @@ ln -s ./xterm.svg ./org.gnome.Terminal.svg
 ln -s ./yast-sysconfig.svg ./org.gnome.tweaks.svg
 ln -s ./utilities-system-monitor.svg ./org.gnome.SystemMonitor.svg
 ln -s ./extensions.svg ./org.gnome.Shell.Extensions.svg
+ln -s ./mail-client.svg ./evolution.svg
+ln -s ./file-roller.svg ./org.gnome.FileRoller.svg
+ln -s ./gedit.svg ./org.gnome.TextEditor.svg
+ln -s ./font.svg ./org.gnome.font-viewer.svg
+ln -s ./accessories-character-map.svg ./org.gnome.Characters.svg
+ln -s ./protoncalendar.svg ./org.gnome.Calendar.svg
+ln -s ./acroread.svg ./org.gnome.Evince.svg
+ln -s ./clock.svg ./org.gnome.clocks.svg
+ln -s ./gparted.svg ./org.gnome.baobab.svg
+ln -s ./zoom.svg ./org.gnome.Totem.svg
+ln -s ./imageviewer.svg ./org.gnome.Loupe.svg
+ln -s ./kde-im-log-viewer.svg ./org.gnome.Logs.svg
+ln -s ./multimedia-photo-manager.svg ./org.gnome.Snapshot.svg
+ln -s ./password-manager.svg ./org.gnome.seahorse.Application.svg
 ```
