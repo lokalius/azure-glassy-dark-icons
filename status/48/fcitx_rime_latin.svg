@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="47.285591" height="47.28569"
+     viewBox="0 0 12.510734 12.51076">
+  <defs>
+    <linearGradient id="outerStroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A9D9C2"/>
+      <stop offset="1" stop-color="#579D88"/>
+    </linearGradient>
+    <linearGradient id="innerStroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D1EBDD"/>
+      <stop offset="1" stop-color="#83BFA5"/>
+    </linearGradient>
+    <linearGradient id="latinFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C7E8D2"/>
+      <stop offset="1" stop-color="#438D78"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.62" y="0.62" width="11.27" height="11.27" rx="1.55"
+    fill="#A9D9C2" fill-opacity="0.12"
+    stroke="url(#outerStroke)" stroke-width="0.38"/>
+
+  <rect x="2.42" y="2.42" width="7.67" height="7.67" rx="1.28"
+    transform="rotate(45 6.255367 6.25538)"
+    fill="#D1EBDD" fill-opacity="0.10"
+    stroke="url(#innerStroke)" stroke-width="0.32"/>
+
+  <g fill="none" stroke="url(#latinFill)" stroke-width="0.64">
+    <path d="M 5.875,4.45 H 3.675 V 8.05 H 5.875 M 3.675,6.25 H 5.675"
+      stroke-linecap="square"
+      stroke-linejoin="miter"/>
+
+    <path d="M 6.735,8.05 V 5.55 H 8.935 V 8.05"
+      stroke-linecap="square"
+      stroke-linejoin="miter"/>
+  </g>
+</svg>

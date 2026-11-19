@@ -9,7 +9,18 @@ This repository serves as a *complement* to the `Azure Glassy Dark Icons` reposi
 
 ## KDE
 
-*TODO*
+```shell
+mv <Azure-Glassy-Dark-Icons>/places/64/user-trash.svg <Azure-Glassy-Dark-Icons>/places/64/backup-user-trash.svg
+mv <Azure-Glassy-Dark-Icons>/places/64/user-trash-full.svg <Azure-Glassy-Dark-Icons>/places/64/backup-user-trash-full.svg
+ln -s <Azure-Glassy-Dark-Icons>/places/24/user-trash.svg <Azure-Glassy-Dark-Icons>/places/64/user-trash.svg
+ln -s <Azure-Glassy-Dark-Icons>/places/24/user-trash-full.svg <Azure-Glassy-Dark-Icons>/places/64/user-trash-full.svg
+```
+
+### remove symbolic
+
+1. `actions`: `notification-....svg`, `notifications-....svg`
+2. `devices`: `input-keyboard-symbolic.svg`
+3. 
 
 ## Gnome
 
